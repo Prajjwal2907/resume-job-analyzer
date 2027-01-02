@@ -3,7 +3,7 @@ export default function Footer() {
         <footer className="bg-gray-800 text-white p-4 px-8 space-y-2">
             <div className="text-center text-sm">
                 <nav className="flex-wrap flex justify-center gap-4">
-                    <a href="#" className="hover:underline">About</a>
+                    <a href="/about" className="hover:underline">About</a>
                     <a href="#" className="hover:underline">Contact</a>
                     <a href="#" className="hover:underline">Privacy Policy</a>
                     <a href="#" className="hover:underline">Terms</a>

@@ -18,7 +18,7 @@ export default function Header(){
                     <Link href="/dashboard" className="hover:underline">Dashboard</Link>
                     <Link href="/resume-match" className="hover:underline">Resume Match</Link>
                     <Link href="/job-search" className="hover:underline">Job Search</Link>
-                    <Link href="/applications" className="hover:underline">Application Tracking</Link>
+                    <Link href="/job-tracking" className="hover:underline">Application Tracking</Link>
                     <Link href="/settings" className="lg:ml-auto">
                     <Image src="/profile.png" alt="Profile" width={48} height={48} />
                     </Link>
